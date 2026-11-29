@@ -1,0 +1,23 @@
+=== void (FCC O/T network)
+per primitive cell: nodes 3 ['O', 'T+', 'T-'], links 8, plaquettes 6 (length 4), 3-cells 1
+node degrees: {'O': 8, 'T+': 4, 'T-': 4}  link lengths: [np.float64(0.612372)]
+Euler characteristic per cell n0 - n1 + n2 - n3 = 0  (3-torus requires 0)
+max |d1 d0| over 25 random k = 1.8e-15;  max |d2 d1| = 2.6e-15
+ranks at generic k (d0, d1, d2): [(3, 5, 1)]
+  exactness: dim ker d1 = 3 vs dim im d0 = 3  -> EXACT (no local zero-energy magnetic modes)
+  physical (transverse) gauge components per cell = links - rank d0 = 5: 2 photon polarisations + 3 optical branches
+  at k = 0: rank d0 = 2, rank d1 = 3;  H^1 = ker d1 / im d0 has dimension 3  (3-torus: 3 = the three global flux sectors)
+  Pauling ice entropy: S/cell = 2.28684 = ln(9.84375);  S/link = 0.28585
+
+=== pyrochlore spin ice (diamond gauge complex)
+per primitive cell: nodes 2 ['A', 'B'], links 4, plaquettes 4 (length 6), 3-cells -
+node degrees: {'A': 4, 'B': 4}  link lengths: [np.float64(0.612372)]
+max |d1 d0| over 25 random k = 6.2e-16
+ranks at generic k (d0, d1): [(2, 2)]
+  exactness: dim ker d1 = 2 vs dim im d0 = 2  -> EXACT (no local zero-energy magnetic modes)
+  physical (transverse) gauge components per cell = links - rank d0 = 2: 2 photon polarisations + 0 optical branches
+  at k = 0: rank d0 = 1, rank d1 = 0;  H^1 = ker d1 / im d0 has dimension 3  (3-torus: 3 = the three global flux sectors)
+  Pauling ice entropy: S/cell = 0.81093 = ln(2.25000);  S/link = 0.20273   (spin ice: 0.5 ln 1.5 = 0.20273 per spin)
+
+Reading: both complexes are proper (orientation-consistent, exact) gauge complexes.  The void network carries
+5 transverse gauge components per cell where the cubic Maxwell lattice carries 2: the photon plus 3 optical branches.

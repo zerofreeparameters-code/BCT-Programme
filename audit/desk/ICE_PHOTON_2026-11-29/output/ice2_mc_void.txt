@@ -1,0 +1,55 @@
+void (FCC O/T network)  L = 4  links 512  voids 192  equil 2000 + meas 10000 sweeps  (4s)
+  mean loop length per attempt 9.01;  <|n|^2> = 28.826 +- 0.233  (first quarter 29.00, last quarter 28.67: equilibration check)
+  <n.n>/L = 7.2066 +- 0.0581      flippable plaquette fraction = 0.28978 +- 0.00016
+  link-pair correlation at O (z = 8): -0.142857   exact ice value -0.142857
+  link-pair correlation at T+ (z = 4): -0.333333   exact ice value -0.333333
+  link-pair correlation at T- (z = 4): -0.333333   exact ice value -0.333333
+  |q| = 1.9238:  S_long = 0.00001   S_trans = 0.19848   ratio 0.0001
+  |q| = 2.2214:  S_long = 0.00000   S_trans = 0.20300   ratio 0.0000
+  |q| = 3.8476:  S_long = 0.00065   S_trans = 0.19530   ratio 0.0033
+  |q| = 1.9238:  S_long = 0.00001   S_trans = 0.19283   ratio 0.0001
+  |q| = 4.4429:  S_long = 0.00000   S_trans = 0.19714   ratio 0.0000
+void (FCC O/T network)  L = 6  links 1728  voids 648  equil 2000 + meas 10000 sweeps  (11s)
+  mean loop length per attempt 7.74;  <|n|^2> = 43.290 +- 0.362  (first quarter 44.15, last quarter 42.16: equilibration check)
+  <n.n>/L = 7.2151 +- 0.0603      flippable plaquette fraction = 0.29064 +- 0.00007
+  link-pair correlation at O (z = 8): -0.142857   exact ice value -0.142857
+  link-pair correlation at T+ (z = 4): -0.333333   exact ice value -0.333333
+  link-pair correlation at T- (z = 4): -0.333333   exact ice value -0.333333
+  |q| = 1.2825:  S_long = 0.00000   S_trans = 0.19999   ratio 0.0000
+  |q| = 1.4810:  S_long = 0.00000   S_trans = 0.20387   ratio 0.0000
+  |q| = 2.5651:  S_long = 0.00006   S_trans = 0.19936   ratio 0.0003
+  |q| = 1.2825:  S_long = 0.00000   S_trans = 0.19559   ratio 0.0000
+  |q| = 2.9619:  S_long = 0.00000   S_trans = 0.19721   ratio 0.0000
+void (FCC O/T network)  L = 8  links 4096  voids 1536  equil 2000 + meas 10000 sweeps  (30s)
+  mean loop length per attempt 6.87;  <|n|^2> = 56.932 +- 0.640  (first quarter 59.43, last quarter 55.72: equilibration check)
+  <n.n>/L = 7.1165 +- 0.0800      flippable plaquette fraction = 0.29094 +- 0.00007
+  link-pair correlation at O (z = 8): -0.142857   exact ice value -0.142857
+  link-pair correlation at T+ (z = 4): -0.333333   exact ice value -0.333333
+  link-pair correlation at T- (z = 4): -0.333333   exact ice value -0.333333
+  |q| = 0.9619:  S_long = 0.00000   S_trans = 0.20673   ratio 0.0000
+  |q| = 1.1107:  S_long = 0.00000   S_trans = 0.19882   ratio 0.0000
+  |q| = 1.9238:  S_long = 0.00001   S_trans = 0.19812   ratio 0.0001
+  |q| = 0.9619:  S_long = 0.00000   S_trans = 0.20184   ratio 0.0000
+  |q| = 2.2214:  S_long = 0.00000   S_trans = 0.20245   ratio 0.0000
+void (FCC O/T network)  L = 10  links 8000  voids 3000  equil 2000 + meas 10000 sweeps  (58s)
+  mean loop length per attempt 6.58;  <|n|^2> = 71.474 +- 1.484  (first quarter 73.96, last quarter 74.61: equilibration check)
+  <n.n>/L = 7.1474 +- 0.1484      flippable plaquette fraction = 0.29094 +- 0.00004
+  link-pair correlation at O (z = 8): -0.142857   exact ice value -0.142857
+  link-pair correlation at T+ (z = 4): -0.333333   exact ice value -0.333333
+  link-pair correlation at T- (z = 4): -0.333333   exact ice value -0.333333
+  |q| = 0.7695:  S_long = 0.00000   S_trans = 0.19699   ratio 0.0000
+  |q| = 0.8886:  S_long = 0.00000   S_trans = 0.19449   ratio 0.0000
+  |q| = 1.5391:  S_long = 0.00000   S_trans = 0.20076   ratio 0.0000
+  |q| = 0.7695:  S_long = 0.00000   S_trans = 0.19611   ratio 0.0000
+  |q| = 1.7772:  S_long = 0.00000   S_trans = 0.20110   ratio 0.0000
+void (FCC O/T network)  L = 12  links 13824  voids 5184  equil 2000 + meas 10000 sweeps  (96s)
+  mean loop length per attempt 6.49;  <|n|^2> = 86.580 +- 2.384  (first quarter 81.15, last quarter 86.30: equilibration check)
+  <n.n>/L = 7.2150 +- 0.1987      flippable plaquette fraction = 0.29105 +- 0.00004
+  link-pair correlation at O (z = 8): -0.142857   exact ice value -0.142857
+  link-pair correlation at T+ (z = 4): -0.333333   exact ice value -0.333333
+  link-pair correlation at T- (z = 4): -0.333333   exact ice value -0.333333
+  |q| = 0.6413:  S_long = 0.00000   S_trans = 0.19585   ratio 0.0000
+  |q| = 0.7405:  S_long = 0.00000   S_trans = 0.19764   ratio 0.0000
+  |q| = 1.2825:  S_long = 0.00000   S_trans = 0.20168   ratio 0.0000
+  |q| = 0.6413:  S_long = 0.00000   S_trans = 0.19703   ratio 0.0000
+  |q| = 1.4810:  S_long = 0.00000   S_trans = 0.19932   ratio 0.0000

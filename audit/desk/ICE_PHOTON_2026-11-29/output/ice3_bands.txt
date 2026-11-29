@@ -1,0 +1,42 @@
+=== void (FCC O/T network)
+  small-k photon:  v^2 = lambda/k^2 for the two lowest transverse branches (isotropy test, O_h)
+    [100]   |k| = 0.02:  v^2 = 0.249999, 0.249999   (optical branches here at omega = 2.8284)
+    [100]   |k| = 0.05:  v^2 = 0.249993, 0.249993   (optical branches here at omega = 2.8283)
+    [110]   |k| = 0.02:  v^2 = 0.249998, 0.249998   (optical branches here at omega = 2.8284)
+    [110]   |k| = 0.05:  v^2 = 0.249987, 0.249987   (optical branches here at omega = 2.8283)
+    [111]   |k| = 0.02:  v^2 = 0.249998, 0.249998   (optical branches here at omega = 2.8284)
+    [111]   |k| = 0.05:  v^2 = 0.249985, 0.249985   (optical branches here at omega = 2.8283)
+    random  |k| = 0.02:  v^2 = 0.249998, 0.249998   (optical branches here at omega = 2.8284)
+    random  |k| = 0.05:  v^2 = 0.249987, 0.249987   (optical branches here at omega = 2.8283)
+  => photon speed c = sqrt(UK) * a * 0.50000; spread over directions/polarisations 0.001 % (at |k| = 0.02)
+  band energies omega/sqrt(UK) at high-symmetry points (all transverse branches):
+    G: 0.0000  0.0001  2.8284  2.8284  2.8284
+    X: 2.0000  2.0000  2.0000  2.0000  2.8284
+    W: 2.0000  2.0000  2.0000  2.0000  2.8284
+    K: 1.8478  1.8478  2.1414  2.1414  2.8284
+    L: 1.4142  1.4142  2.4495  2.4495  2.8284
+  photon band top (path G-X-W-L-G-K): omega = 2.0000
+  optical branches: lowest reaches down to omega = 2.0000 (touches the photon band at X/W where both = 2.0000);
+  highest optical branch: min 2.828427, max 2.828427 -> FLAT band (localised gauge mode) at omega = 2.828427 = sqrt(8.0000)
+
+=== pyrochlore spin ice (diamond gauge complex)
+  small-k photon:  v^2 = lambda/k^2 for the two lowest transverse branches (isotropy test, O_h)
+    [100]   |k| = 0.02:  v^2 = 1.999967, 1.999967
+    [100]   |k| = 0.05:  v^2 = 1.999792, 1.999792
+    [110]   |k| = 0.02:  v^2 = 1.999958, 1.999958
+    [110]   |k| = 0.05:  v^2 = 1.999740, 1.999740
+    [111]   |k| = 0.02:  v^2 = 1.999956, 1.999956
+    [111]   |k| = 0.05:  v^2 = 1.999722, 1.999722
+    random  |k| = 0.02:  v^2 = 1.999958, 1.999958
+    random  |k| = 0.05:  v^2 = 1.999739, 1.999739
+  => photon speed c = sqrt(UK) * a * 1.41420; spread over directions/polarisations 0.001 % (at |k| = 0.02)
+  band energies omega/sqrt(UK) at high-symmetry points (all transverse branches):
+    G: 0.0001  0.0001
+    X: 4.0000  4.0000
+    W: 4.0000  4.0000
+    K: 3.9569  3.9569
+    L: 3.4641  3.4641
+  photon band top (path G-X-W-L-G-K): omega = 4.0000
+
+Reading: in both complexes the Coulomb phase carries exactly two degenerate, isotropic, linearly dispersing photon
+polarisations; the void network adds three gapped optical gauge branches at the lattice scale.

@@ -1,0 +1,61 @@
+pyrochlore spin ice (diamond gauge complex)  L = 4  links 256  voids 128  equil 2000 + meas 10000 sweeps  (2s)
+  mean loop length per attempt 13.18;  <|n|^2> = 17.860 +- 0.163  (first quarter 17.83, last quarter 17.37: equilibration check)
+  <n.n>/L = 4.4649 +- 0.0407      flippable plaquette fraction = 0.17307 +- 0.00015
+  link-pair correlation at A (z = 4): -0.333333   exact ice value -0.333333
+  link-pair correlation at B (z = 4): -0.333333   exact ice value -0.333333
+  |q| = 1.9238:  S_long = 0.00000   S_trans = 0.25025   ratio 0.0000
+  |q| = 2.2214:  S_long = 0.00000   S_trans = 0.24555   ratio 0.0000
+  |q| = 3.8476:  S_long = 0.00000   S_trans = 0.24195   ratio 0.0000
+  |q| = 1.9238:  S_long = 0.00000   S_trans = 0.25345   ratio 0.0000
+  |q| = 4.4429:  S_long = 0.00000   S_trans = 0.24708   ratio 0.0000
+pyrochlore spin ice (diamond gauge complex)  L = 6  links 864  voids 432  equil 2000 + meas 10000 sweeps  (9s)
+  mean loop length per attempt 13.94;  <|n|^2> = 27.164 +- 0.175  (first quarter 27.16, last quarter 27.45: equilibration check)
+  <n.n>/L = 4.5274 +- 0.0292      flippable plaquette fraction = 0.17456 +- 0.00009
+  link-pair correlation at A (z = 4): -0.333333   exact ice value -0.333333
+  link-pair correlation at B (z = 4): -0.333333   exact ice value -0.333333
+  |q| = 1.2825:  S_long = 0.00000   S_trans = 0.24728   ratio 0.0000
+  |q| = 1.4810:  S_long = 0.00000   S_trans = 0.24648   ratio 0.0000
+  |q| = 2.5651:  S_long = 0.00000   S_trans = 0.25334   ratio 0.0000
+  |q| = 1.2825:  S_long = 0.00000   S_trans = 0.24659   ratio 0.0000
+  |q| = 2.9619:  S_long = 0.00000   S_trans = 0.25470   ratio 0.0000
+pyrochlore spin ice (diamond gauge complex)  L = 8  links 2048  voids 1024  equil 2000 + meas 10000 sweeps  (23s)
+  mean loop length per attempt 12.35;  <|n|^2> = 35.856 +- 0.287  (first quarter 35.86, last quarter 35.92: equilibration check)
+  <n.n>/L = 4.4820 +- 0.0359      flippable plaquette fraction = 0.17493 +- 0.00004
+  link-pair correlation at A (z = 4): -0.333333   exact ice value -0.333333
+  link-pair correlation at B (z = 4): -0.333333   exact ice value -0.333333
+  |q| = 0.9619:  S_long = 0.00000   S_trans = 0.25070   ratio 0.0000
+  |q| = 1.1107:  S_long = 0.00000   S_trans = 0.25176   ratio 0.0000
+  |q| = 1.9238:  S_long = 0.00000   S_trans = 0.24897   ratio 0.0000
+  |q| = 0.9619:  S_long = 0.00000   S_trans = 0.25080   ratio 0.0000
+  |q| = 2.2214:  S_long = 0.00000   S_trans = 0.25492   ratio 0.0000
+pyrochlore spin ice (diamond gauge complex)  L = 10  links 4000  voids 2000  equil 2000 + meas 10000 sweeps  (48s)
+  mean loop length per attempt 11.09;  <|n|^2> = 44.792 +- 0.352  (first quarter 44.95, last quarter 44.20: equilibration check)
+  <n.n>/L = 4.4792 +- 0.0352      flippable plaquette fraction = 0.17512 +- 0.00004
+  link-pair correlation at A (z = 4): -0.333333   exact ice value -0.333333
+  link-pair correlation at B (z = 4): -0.333333   exact ice value -0.333333
+  |q| = 0.7695:  S_long = 0.00000   S_trans = 0.25196   ratio 0.0000
+  |q| = 0.8886:  S_long = 0.00000   S_trans = 0.24508   ratio 0.0000
+  |q| = 1.5391:  S_long = 0.00000   S_trans = 0.24729   ratio 0.0000
+  |q| = 0.7695:  S_long = 0.00000   S_trans = 0.25393   ratio 0.0000
+  |q| = 1.7772:  S_long = 0.00000   S_trans = 0.24367   ratio 0.0000
+pyrochlore spin ice (diamond gauge complex)  L = 12  links 6912  voids 3456  equil 2000 + meas 10000 sweeps  (84s)
+  mean loop length per attempt 10.44;  <|n|^2> = 53.904 +- 0.410  (first quarter 53.45, last quarter 55.22: equilibration check)
+  <n.n>/L = 4.4920 +- 0.0342      flippable plaquette fraction = 0.17517 +- 0.00002
+  link-pair correlation at A (z = 4): -0.333333   exact ice value -0.333333
+  link-pair correlation at B (z = 4): -0.333333   exact ice value -0.333333
+  |q| = 0.6413:  S_long = 0.00000   S_trans = 0.24514   ratio 0.0000
+  |q| = 0.7405:  S_long = 0.00000   S_trans = 0.25249   ratio 0.0000
+  |q| = 1.2825:  S_long = 0.00000   S_trans = 0.24781   ratio 0.0000
+  |q| = 0.6413:  S_long = 0.00000   S_trans = 0.24943   ratio 0.0000
+  |q| = 1.4810:  S_long = 0.00000   S_trans = 0.25165   ratio 0.0000
+pyrochlore spin ice (diamond gauge complex)  L = 14  links 10976  voids 5488  equil 2000 + meas 10000 sweeps  (137s)
+  mean loop length per attempt 10.15;  <|n|^2> = 62.761 +- 0.755  (first quarter 65.01, last quarter 63.32: equilibration check)
+  <n.n>/L = 4.4829 +- 0.0539      flippable plaquette fraction = 0.17513 +- 0.00002
+  link-pair correlation at A (z = 4): -0.333333   exact ice value -0.333333
+  link-pair correlation at B (z = 4): -0.333333   exact ice value -0.333333
+  |q| = 0.5497:  S_long = 0.00000   S_trans = 0.25762   ratio 0.0000
+  |q| = 0.6347:  S_long = 0.00000   S_trans = 0.24547   ratio 0.0000
+  |q| = 1.0993:  S_long = 0.00000   S_trans = 0.25275   ratio 0.0000
+  |q| = 0.5497:  S_long = 0.00000   S_trans = 0.25228   ratio 0.0000
+  |q| = 1.2694:  S_long = 0.00000   S_trans = 0.25375   ratio 0.0000
+FINISHED

@@ -1,0 +1,23 @@
+Exact diagonalisation of one 4-window loop: splitting of the two ice states (= 2 g) vs 2 (tO^2 + tT^2)/J
+   t/J      tO/J    tT/J      2g (ED)        2(tO^2+tT^2)/J    ratio
+    0.20     0.200   0.200    1.489125e-01    1.600000e-01      0.93070
+    0.20     0.200   0.100    9.544512e-02    1.000000e-01      0.95445
+    0.10     0.100   0.100    3.923048e-02    4.000000e-02      0.98076
+    0.10     0.100   0.050    2.469508e-02    2.500000e-02      0.98780
+    0.05     0.050   0.050    9.950494e-03    1.000000e-02      0.99505
+    0.05     0.050   0.025    6.230590e-03    6.250000e-03      0.99689
+    0.02     0.020   0.020    1.598722e-03    1.600000e-03      0.99920
+    0.02     0.020   0.010    9.995005e-04    1.000000e-03      0.99950
+    0.01     0.010   0.010    3.999200e-04    4.000000e-04      0.99980
+    0.01     0.010   0.005    2.499688e-04    2.500000e-04      0.99988
+
+Speed problem (order of magnitude):
+  a charge (a void with one boson too many) moves at FIRST order:   v_charge ~ t a / hbar
+  the photon speed comes from the ring term at SECOND order:        c ~ g a / hbar = (t/J) t a / hbar  (times O(1), Part 3: c = (1/2) sqrt(UK) a)
+  so v_charge / c ~ J / t, which must be >> 1 for the ice rule (hard constraint) to hold at all.
+    J/t =    5:  charges outrun the emergent light by a factor ~ 5
+    J/t =   10:  charges outrun the emergent light by a factor ~ 10
+    J/t =   30:  charges outrun the emergent light by a factor ~ 30
+    J/t =  100:  charges outrun the emergent light by a factor ~ 100
+  The emergent charges are faster than the emergent light: Cherenkov emission, no common light cone.
+  (Same in quantum spin ice, where spinons hop at first order in J_pm and the photon is third order.)
