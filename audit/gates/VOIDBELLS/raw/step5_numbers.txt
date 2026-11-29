@@ -1,0 +1,11 @@
+mu = 0.18619 /a^2
+quantity                      lam (1/a^2)           lam/mu      eps(lam)/mu
+lam_ac(X)                  9.760 ± 0.004    52.42 ± 0.02    53.41 ± 0.02  
+lam_ac(L)                  5.814 ± 0.003    31.23 ± 0.02    32.21 ± 0.02  
+lam_ac(W)                  9.760 ± 0.004    52.42 ± 0.02    53.41 ± 0.02  
+max_K lam0                 9.760 ± 0.004    52.42 ± 0.02    53.41 ± 0.02  W (X-W line flat to 3e-4)
+min_K lam1                14.927 ± 0.011    80.18 ± 0.06    81.17 ± 0.06  X
+lam1(Gamma)               24.916 ± 0.022   133.83 ± 0.12   134.82 ± 0.12  
+triplet(Gamma), T1u       46.685 ± 0.046   250.74 ± 0.25   251.74 ± 0.25  
+gap ratio min lam1 / max lam0 = 1.5294 ± 0.0013;  in eps: 1.5197
+triplet bandwidths: {'flat_pair_GX': 0.054036724971606255, 'flat_pair_GL': 0.02760127533394826, 'third_branch_first_step_GX': 48.560848294016395, 'third_branch_first_step_GL': 48.62020991493332}
