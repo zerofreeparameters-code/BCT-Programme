@@ -36,8 +36,12 @@ conditional SC-DL-3 at CONJECTURE with confinement (SC-DL-2) as the residual ris
 construction, not a repair of the written theory. DL-STIFF (12 Nov; replicated blind twice the same
 evening) found that nothing fixes that construction's coupling β, so it is at least a three-input theory whose geometric content
 is the lattice itself; DL-BETA (pre-registered) measures where its Coulomb phase begins. What survives is the void geometry (r_oct, r_tet, α₀ as a number, ξ/a = 2.3175,
-the percolating network) plus one live CONJECTURE for the sphere interiors (BUBBLE_BELLS), which
-BB-ALPHA is queued to anchor. This paragraph is a reading, not a result; any gate may move it.
+the percolating network) plus one live CONJECTURE for the sphere interiors (BUBBLE_BELLS), whose
+tortuosity Gate BB-ALPHA has since anchored (SC-BBA-1, α_∞ = 1.64 ± 0.02); desk-check BUBBLE_BELLS2
+(23 Nov) then retired the sphere-interior κ-ladder in favour of resonating voids ("void bells"), and
+desk-check ICE_PHOTON (29 Nov) found the void network hosts an emergent photon if an ice rule is
+added on the windows (geometry passes; the inputs and a charges-faster-than-light defect are the
+cost). This paragraph is a reading, not a result; any gate may move it.
 
 ## Closed — result committed under `audit/gates/` (39 directories at `bf04815`; DLSTIFF added 12 Nov at `d67f5ca`)
 
@@ -78,7 +82,8 @@ BB-ALPHA is queued to anchor. This paragraph is a reading, not a result; any gat
 | PLASMOID | 24 Oct | SC-PLASMOID-3 HALT: no qualifying dataset obtainable; pilot results exploratory only. SC-PLASMOID-5 open (Stenhoff 1999 unread). | `gates/PLASMOID/` |
 | SINGLET | 25 Oct | SC-SINGLET-2 (IMPORT): the singlet curve needs the signed-measure ingredients added on the written S¹ phase. Ledger entry (25 Oct, same-day re-run check) now in the tree. | `gates/SINGLET/` (+ `gate_SINGLET_LEDGER_ENTRY.md`, recovered 12 Nov) |
 | TWIST | 8 Nov (+ blind replication 9 Nov) | SC-TWIST-1, kill at Q1: no Maxwell-type term for the twist field (c_F ≤ 0), a slaved to the texture; Q2–Q4 fail; 0/4 shell properties derived. | `gates/TWIST/` (+ `replication_2026-11-09/`, unblinded addendum) |
-| BUBBLE_BELLS | 10 Nov | SC-BB-2: construction holds, with repairs (α_∞ = 1.64 ± 0.03, c_eff = 0.78 c_s, κ_ℓ ladder). Same-session, non-blind, **CONJECTURE cap**. | `gates/BUBBLE_BELLS/` |
+| BUBBLE_BELLS | 10 Nov | SC-BB-2: construction holds, with repairs (α_∞ = 1.64 ± 0.03, c_eff = 0.78 c_s, κ_ℓ ladder). Same-session, non-blind, **CONJECTURE cap**. κ_ℓ ladder (N5–N7, N10) recommended for retirement by desk-check BUBBLE_BELLS2 (`desk/BUBBLE_BELLS2_2026-11-23/`). | `gates/BUBBLE_BELLS/` |
+| BBALPHA | 17 Nov (merged to `main` 23 Nov, `61a4d8c`) | **SC-BBA-1 (anchored).** Fourier–Galerkin spectral homogenisation (neither FD nor random walk): α_∞ = 1.64 ± 0.02, within 0.24 % of BUBBLE_BELLS' value; Maxwell/Hashin–Shtrikman bound α_∞ ≥ 1.370 consistent. Fresh thread, Opus 4.8, CONJECTURE (independently anchored). | `gates/BBALPHA/` |
 | BULK | 11 Nov | SC-BULK-1, all four variants: no K_BCT is a G-free output of the equation of state; every chain ends in ρ_Planck, m_P or a = ℓ_P. CN-BULK-01…07. | `gates/BULK/` |
 | SONO | 12 Nov | SC-SONO-1: Letter 110's #154/#155 reproduce arithmetically, but both comparison values are the letter's own (200 nm = water's absorption edge; no SBSL peak at 350–370 nm; 380 nm not a biophoton band). Net −6.0 / −9.5 bits under PRED2. CN-SONO-01…13. | `gates/SONO/` |
 | DL-STIFF | 12 Nov (+ blind replications REP2, REP3, 12 Nov) | Hypothetical-construction gate (DL option B). **SC-DLS-2 (free input)**: R1–R5 and four routes found in the open R6 slot all closed by their pre-registered kill tests; the plaquette coupling β of the added link field is a parameter. Load-bearing: CN-DLS-01 (a medium neutral under a_e contributes nothing to the effective action for a, so β_eff = β_bare) and CN-DLS-02 (the only coupling-free way for the medium to fix β is q ≠ 0, which is the Meissner mass). DL theory: 3 free inputs (4 in the card's Q5 form). Post-gate note PGN-01…07: App E.1 §3.3 *assumes* J = 1/(4πα₀) ("Taking …"), so R6d closes as an assertion. **Replicated**: REP2 and REP3 (both Opus 5.5, blind, `9993a23` fetched alone) return SC-DLS-2 with the same load-bearing notices and identical shared numbers; eight distinct R6 routes across the three runs, all closed; every script of all three runs reproduces byte for byte. **Same-session cap lifted** (comparison record §9; REP2 and REP3 count as one confirmation for independence, §8). Quote the candidate unit-free as β_geom = 1/(4 r_oct r_tet) = 10.74201848; "2ξ²/a²" gives that only with a = sphere diameter (REP2 CN-DLS-08). | `gates/DLSTIFF/` (result `d67f5ca`, post-gate note `35d5898`; `REP2/` `4a1a83d`; `REP3/` `a2d47c9`; `gate_DLSTIFF_COMPARISON.md`) |
@@ -87,12 +92,11 @@ BB-ALPHA is queued to anchor. This paragraph is a reading, not a result; any gat
 Not in this table because it is not a gate result: `gates/PT/` holds only the PT card and its
 PREREG line (result is Project-side — debt, below).
 
-## Pre-registered in the tree, no result directory (9)
+## Pre-registered in the tree, no result directory (8)
 
 | gate | card committed | state |
 |---|---|---|
 | **DL-BETA** | 12 Nov 2026 (`eae34f3b…`, `PREREG_20261112_DLBETA`; commit `bf7d97a`) | **Run requested 12 Nov** (see "Running"). β_c of compact U(1), Wilson action, on the FCC void network × time; CRIT2's method under LATT's conventions; Z4 calibration is the halt criterion. `gates/DLBETA/` holds only the card-thread desk check (49 assertions; no Monte Carlo in β ∈ [0.2, 5]; loops forced = rhombic faces of the FCC Voronoi tessellation; 1/e² = β/√2 at β_t = β_s). |
-| **BBALPHA** | 10 Nov 2026 (`95172ce8…`, `PREREG_20261110_BBALPHA`) | **NOT RUN. Next to run** — fresh thread, memory and past-chats off, commit-pinned raw URL. Anchors BUBBLE_BELLS' α_∞ = 1.64 ± 0.03 by literature (Sangani–Acrivos 1983, Cheng–Torquato 1997) + an independent method. |
 | VOID | 17 Oct 2026 (`e04f69db…`) | Pre-registered, unrun (do the void-volume / void-eigenvalue formulas survive the true concave void geometry?). |
 | LATT | 17 Oct 2026 (`1dccde5b…`) | **Run** per the run thread (17 Oct; ~11.7 h; verdict SC-LATT-1 for the β_∞ table, transition order undetermined, CN-LATT-01/02) — result + patch never applied. Debt. |
 | FORK | 11 Oct 2026 (`c21bc5d6…`) | **Run** 11 Oct, SC-FORK-2 (base rate; CN-FORK-02: the 14 non-geometric atoms alone reach 48/48 at 0.1 %) — result patch 0001 + ledger patch 0002 never applied. Debt. |
@@ -124,7 +128,10 @@ Verdicts here are quoted from the Project docs or the Cold Ledger, not from this
   their record is the Cold Ledger. `audit/desk/routeC_reconciliation.md` (+ ADDENDUM) is the one
   piece of that work committed. `audit/desk/VOID_2026-11-08/` (recovered 12 Nov) is the 8 Nov
   session record: TWIST's first run and the VOID/HCP/gravity/light-speed desk checks, all
-  same-session CONJECTURE.
+  same-session CONJECTURE. `audit/desk/BUBBLE_BELLS2_2026-11-23/` (bell resonance, void-network
+  Bloch bands, condensate-mass sweep) and `audit/desk/ICE_PHOTON_2026-11-29/` (ice rule on the void
+  windows → Coulomb phase and emergent photon; amendments proposed to CN-ICE-05 and CN-ICE-07) are
+  later desk checks, same-session CONJECTURE, memory on (disclosed).
 
 ## Running, and ready to run alongside (12 Nov, evening)
 
@@ -143,8 +150,8 @@ Verdicts here are quoted from the Project docs or the Cold Ledger, not from this
 
 ## Queued, in order
 
-1. **Run Gate BB-ALPHA** (pre-registered 10 Nov; card and run prompt as above). The one favourable
-   CONJECTURE on the board depends on it.
+1. ~~Run Gate BB-ALPHA~~ — **done**: run 17 Nov, SC-BBA-1; the result sat on branch
+   `gate-BBALPHA-result` until merged to `main` on 23 Nov (`61a4d8c`). See the Closed table.
 2. **Clear the remaining deliverable debt** — done 12 Nov for everything that was in `~/Downloads`
    (ICE, KL, MIX, STIFF, DL, SINGLET ledger entry, RATIO-OBS card, VOID desk check). Still owed:
    FORK 0001 + 0002, FWD7 0001 + 0002, LATT, the FORK2 card (find the files — phone or trash);
@@ -152,9 +159,16 @@ Verdicts here are quoted from the Project docs or the Cold Ledger, not from this
    docs. Each is a result that does not exist as far as this tree is concerned.
 3. **Gate VOID** (pre-registered 17 Oct, unrun).
 4. **Gate DYN** — run or withdraw (card 10 Oct; no run located).
-6. **From BUBBLE_BELLS (10 Nov):** a dispersion gate (bells at the zone edge vs the O(k⁴) Lorentz
-   term, CN-QED-09) and an INVENTORY-style sweep of the condensate mass m used across the corpus vs
-   the implied 0.24 m_P. Both still to be carded.
+6. **From BUBBLE_BELLS (10 Nov) and the desk checks of 23 and 29 Nov:** (a) **Gate VOID_BELLS** —
+   card the gate drafted in `desk/BUBBLE_BELLS2_2026-11-23/` §5 (independent check of the void
+   network's acoustic-band top and complete gap); it supersedes the bell-dispersion gate.
+   (b) INVENTORY-style sweep of the condensate mass m: desk-check BUBBLE_BELLS2 §3 already found
+   two incompatible values (m = m_P in Letter 20 vs 0.305 m_P from AZ6 + App E.3); card it.
+   (c) **Gate QICE** — quantum Monte Carlo of ring exchange on the void network's ice manifold
+   (`desk/ICE_PHOTON_2026-11-29/` §8): does the emergent photon survive away from the RK point?
+   Heavy; a scheduled cloud task. (d) Ledger: amend CN-ICE-05 (Polyakov is a 2+1D theorem; DL-BETA
+   measured the 3+1D Coulomb phase on this network) and CN-ICE-07 ("geometry-fixed" → "geometry-
+   permitted": the photon's existence is geometric, its speed and α are not).
 7. **From SONO (12 Nov):** CN-SONO-13 — `BCT_Volumes_Zenodo_Guide.md` L40 should stop describing
    #154/#155 as errors of −0.3 % / +0.65 % against observation; CN-SONO-08 — before the next
    fit audit, write down a comparison-value charge rule (the card cited a "PRED2 drift rule" that
