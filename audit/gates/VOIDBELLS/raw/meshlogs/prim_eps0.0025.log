@@ -1,0 +1,442 @@
+Info    : Setting mesh master using transformation
+Info    : Setting curve master 63 - 3
+Info    : Setting curve master 53 - 2
+Info    : Setting curve master 45 - 1
+Info    : Setting mesh master using transformation
+Info    : Setting curve master 56 - 11
+Info    : Setting curve master 66 - 44
+Info    : Setting curve master 62 - 29
+Info    : Setting mesh master using transformation
+Info    : Setting curve master 43 - 13
+Info    : Setting curve master 57 - 33
+Info    : Setting curve master 24 - 6
+Info    : Setting mesh master using transformation
+Info    : Setting curve master 60 - 47
+Info    : Setting curve master 67 - 49
+Info    : Setting curve master 40 - 16
+Info    : Setting mesh master using transformation
+Info    : Setting curve master 35 - 28
+Info    : Setting curve master 19 - 4
+Info    : Setting curve master 52 - 30
+Info    : Setting mesh master using transformation
+Info    : Setting curve master 65 - 64
+Info    : Setting curve master 38 - 26
+Info    : Setting curve master 51 - 34
+windows on cell faces: 12 sphere patches: 9
+contact curves: 29
+Info    : Reconstructing periodicity for curve connection 19 - 4
+Info    : Reconstructing periodicity for curve connection 24 - 6
+Info    : Reconstructing periodicity for curve connection 35 - 28
+Info    : Reconstructing periodicity for curve connection 38 - 26
+Info    : Reconstructing periodicity for curve connection 40 - 16
+Info    : Reconstructing periodicity for curve connection 43 - 13
+Info    : Reconstructing periodicity for curve connection 45 - 1
+Info    : Reconstructing periodicity for curve connection 51 - 34
+Info    : Reconstructing periodicity for curve connection 52 - 30
+Info    : Reconstructing periodicity for curve connection 53 - 2
+Info    : Reconstructing periodicity for curve connection 56 - 11
+Info    : Reconstructing periodicity for curve connection 57 - 33
+Info    : Reconstructing periodicity for curve connection 60 - 47
+Info    : Reconstructing periodicity for curve connection 62 - 29
+Info    : Reconstructing periodicity for curve connection 63 - 3
+Info    : Reconstructing periodicity for curve connection 65 - 64
+Info    : Reconstructing periodicity for curve connection 66 - 44
+Info    : Reconstructing periodicity for curve connection 67 - 49
+Info    : Reconstructing periodicity for surface connection 13 - 5
+Info    : Reconstructing periodicity for surface connection 14 - 7
+Info    : Reconstructing periodicity for surface connection 17 - 16
+Info    : Reconstructing periodicity for surface connection 19 - 11
+Info    : Reconstructing periodicity for surface connection 20 - 1
+Info    : Reconstructing periodicity for surface connection 21 - 9
+Info    : Meshing 1D...
+Info    : [  0%] Meshing curve 1 (Circle)
+Info    : [  0%] Meshing curve 2 (Circle)
+Info    : [  0%] Meshing curve 3 (Circle)
+Info    : [ 10%] Meshing curve 4 (Circle)
+Info    : [ 10%] Meshing curve 5 (Circle)
+Info    : [ 10%] Meshing curve 6 (Circle)
+Info    : [ 10%] Meshing curve 7 (Circle)
+Info    : [ 10%] Meshing curve 8 (Circle)
+Info    : [ 10%] Meshing curve 9 (Circle)
+Info    : [ 20%] Meshing curve 10 (Circle)
+Info    : [ 20%] Meshing curve 11 (Circle)
+Info    : [ 20%] Meshing curve 12 (Circle)
+Info    : [ 20%] Meshing curve 13 (Circle)
+Info    : [ 20%] Meshing curve 14 (Circle)
+Info    : [ 20%] Meshing curve 15 (Circle)
+Info    : [ 30%] Meshing curve 16 (Circle)
+Info    : [ 30%] Meshing curve 17 (Circle)
+Info    : [ 30%] Meshing curve 18 (Circle)
+Info    : [ 30%] Meshing curve 19 (Circle) as a copy of curve 4
+Info    : [ 30%] Meshing curve 20 (Circle)
+Info    : [ 30%] Meshing curve 22 (Circle)
+Info    : [ 40%] Meshing curve 23 (Circle)
+Info    : [ 40%] Meshing curve 24 (Circle) as a copy of curve 6
+Info    : [ 40%] Meshing curve 25 (Circle)
+Info    : [ 40%] Meshing curve 26 (Circle)
+Info    : [ 40%] Meshing curve 27 (Circle)
+Info    : [ 40%] Meshing curve 28 (Circle)
+Info    : [ 40%] Meshing curve 29 (Circle)
+Info    : [ 40%] Meshing curve 30 (Circle)
+Info    : [ 50%] Meshing curve 31 (Circle)
+Info    : [ 50%] Meshing curve 32 (Circle)
+Info    : [ 50%] Meshing curve 33 (Circle)
+Info    : [ 50%] Meshing curve 34 (Circle)
+Info    : [ 50%] Meshing curve 35 (Circle) as a copy of curve 28
+Info    : [ 60%] Meshing curve 36 (Circle)
+Info    : [ 60%] Meshing curve 37 (Circle)
+Info    : [ 60%] Meshing curve 38 (Circle) as a copy of curve 26
+Info    : [ 60%] Meshing curve 39 (Circle)
+Info    : [ 60%] Meshing curve 40 (Circle) as a copy of curve 16
+Info    : [ 60%] Meshing curve 41 (Circle)
+Info    : [ 60%] Meshing curve 42 (Circle)
+Info    : [ 70%] Meshing curve 43 (Circle) as a copy of curve 13
+Info    : [ 70%] Meshing curve 44 (Circle)
+Info    : [ 70%] Meshing curve 45 (Circle) as a copy of curve 1
+Info    : [ 70%] Meshing curve 46 (Circle)
+Info    : [ 70%] Meshing curve 47 (Circle)
+Info    : [ 70%] Meshing curve 48 (Circle)
+Info    : [ 80%] Meshing curve 49 (Circle)
+Info    : [ 80%] Meshing curve 50 (Circle)
+Info    : [ 80%] Meshing curve 51 (Circle) as a copy of curve 34
+Info    : [ 80%] Meshing curve 52 (Circle) as a copy of curve 30
+Info    : [ 80%] Meshing curve 53 (Circle) as a copy of curve 2
+Info    : [ 80%] Meshing curve 54 (Circle)
+Info    : [ 80%] Meshing curve 55 (Circle)
+Info    : [ 90%] Meshing curve 56 (Circle) as a copy of curve 11
+Info    : [ 90%] Meshing curve 57 (Circle) as a copy of curve 33
+Info    : [ 90%] Meshing curve 58 (Circle)
+Info    : [ 90%] Meshing curve 60 (Circle) as a copy of curve 47
+Info    : [ 90%] Meshing curve 61 (Circle)
+Info    : [ 90%] Meshing curve 62 (Circle) as a copy of curve 29
+Info    : [ 90%] Meshing curve 63 (Circle) as a copy of curve 3
+Info    : [ 90%] Meshing curve 64 (Circle)
+Info    : [100%] Meshing curve 66 (Circle) as a copy of curve 44
+Info    : [100%] Meshing curve 67 (Circle) as a copy of curve 49
+Info    : [100%] Meshing curve 65 (Circle) as a copy of curve 64
+Info    : Done meshing 1D (Wall 0.760794s, CPU 0.72407s)
+Info    : Meshing 2D...
+Info    : [  0%] Meshing surface 1 (Plane, Frontal-Delaunay)
+Info    : [ 10%] Meshing surface 2 (Sphere, Frontal-Delaunay)
+Info    : [ 10%] Meshing surface 3 (Sphere, Frontal-Delaunay)
+Info    : [ 20%] Meshing surface 4 (Sphere, Frontal-Delaunay)
+Info    : [ 20%] Meshing surface 5 (Plane, Frontal-Delaunay)
+Info    : [ 30%] Meshing surface 6 (Sphere, Frontal-Delaunay)
+Info    : [ 30%] Meshing surface 7 (Plane, Frontal-Delaunay)
+Info    : [ 40%] Meshing surface 8 (Sphere, Frontal-Delaunay)
+Info    : [ 40%] Meshing surface 9 (Plane, Frontal-Delaunay)
+Info    : [ 50%] Meshing surface 10 (Sphere, Frontal-Delaunay)
+Info    : [ 50%] Meshing surface 11 (Plane, Frontal-Delaunay)
+Info    : [ 60%] Meshing surface 12 (Sphere, Frontal-Delaunay)
+Info    : [ 60%] Meshing surface 13 (Plane) as a copy of surface 5
+Info    : [ 70%] Meshing surface 14 (Plane) as a copy of surface 7
+Info    : [ 70%] Meshing surface 15 (Sphere, Frontal-Delaunay)
+Info    : [ 80%] Meshing surface 16 (Plane, Frontal-Delaunay)
+Info    : [ 80%] Meshing surface 17 (Plane) as a copy of surface 16
+Info    : [ 90%] Meshing surface 18 (Sphere, Frontal-Delaunay)
+Info    : [ 90%] Meshing surface 19 (Plane) as a copy of surface 11
+Info    : [100%] Meshing surface 20 (Plane) as a copy of surface 1
+Info    : [100%] Meshing surface 21 (Plane) as a copy of surface 9
+Info    : Done meshing 2D (Wall 0.929978s, CPU 0.890863s)
+Info    : Meshing 3D...
+Info    : 3D Meshing 1 volume with 1 connected component
+Info    : Tetrahedrizing 9001 nodes...
+Info    : Done tetrahedrizing 9009 nodes (Wall 0.182095s, CPU 0.162142s)
+Info    : Reconstructing mesh...
+Info    :  - Creating surface mesh
+Info    :  - Identifying boundary edges
+Info    :  - Recovering boundary
+Info    : Done reconstructing mesh (Wall 0.347457s, CPU 0.318365s)
+Info    : Found volume 1
+Info    : It. 0 - 0 nodes created - worst tet radius 68.1822 (nodes removed 0 0)
+Info    : It. 500 - 459 nodes created - worst tet radius 1.42301 (nodes removed 0 41)
+Info    : It. 1000 - 882 nodes created - worst tet radius 1.15999 (nodes removed 0 118)
+Info    : It. 1500 - 1295 nodes created - worst tet radius 1.03046 (nodes removed 0 205)
+Info    : 3D refinement terminated (10445 nodes total):
+Info    :  - 2 Delaunay cavities modified for star shapeness
+Info    :  - 229 nodes could not be inserted
+Info    :  - 34293 tetrahedra created in 0.136078 sec. (252009 tets/s)
+Info    : 1 node relocations
+Info    : Done meshing 3D (Wall 0.723573s, CPU 0.663835s)
+Info    : Optimizing mesh...
+Info    : Optimizing volume 1
+Info    : Optimization starts (volume = 0.181567) with worst = 0.000960892 / average = 0.58812:
+Info    : 0.00 < quality < 0.10 :       402 elements
+Info    : 0.10 < quality < 0.20 :      1749 elements
+Info    : 0.20 < quality < 0.30 :      3438 elements
+Info    : 0.30 < quality < 0.40 :      2442 elements
+Info    : 0.40 < quality < 0.50 :      3039 elements
+Info    : 0.50 < quality < 0.60 :      4550 elements
+Info    : 0.60 < quality < 0.70 :      5736 elements
+Info    : 0.70 < quality < 0.80 :      6202 elements
+Info    : 0.80 < quality < 0.90 :      4819 elements
+Info    : 0.90 < quality < 1.00 :      1916 elements
+Info    : 1625 edge swaps, 12 node relocations (volume = 0.181567): worst = 0.0270774 / average = 0.606315 (Wall 0.0477322s, CPU 0.047464s)
+Info    : 1713 edge swaps, 14 node relocations (volume = 0.181567): worst = 0.0512807 / average = 0.606806 (Wall 0.0810349s, CPU 0.079808s)
+Info    : 1722 edge swaps, 14 node relocations (volume = 0.181567): worst = 0.0512807 / average = 0.606894 (Wall 0.116838s, CPU 0.114982s)
+Info    : No ill-shaped tets in the mesh :-)
+Info    : 0.00 < quality < 0.10 :       112 elements
+Info    : 0.10 < quality < 0.20 :      1146 elements
+Info    : 0.20 < quality < 0.30 :      2899 elements
+Info    : 0.30 < quality < 0.40 :      2409 elements
+Info    : 0.40 < quality < 0.50 :      2989 elements
+Info    : 0.50 < quality < 0.60 :      4613 elements
+Info    : 0.60 < quality < 0.70 :      5747 elements
+Info    : 0.70 < quality < 0.80 :      6234 elements
+Info    : 0.80 < quality < 0.90 :      4872 elements
+Info    : 0.90 < quality < 1.00 :      1901 elements
+Info    : Done optimizing mesh (Wall 0.16162s, CPU 0.155921s)
+Info    : Optimizing mesh (Netgen)...
+Info    : Optimizing volume 1
+Info    : CalcLocalH: 10445 Points 32940 Elements 17998 Surface Elements 
+Info    : Remove Illegal Elements 
+Info    : 3809 illegal tets 
+Info    : SplitImprove 
+Info    : badmax = 603.864 
+Info    : 539 splits performed 
+Info    : SwapImprove  
+Info    : 398 swaps performed 
+Info    : SwapImprove2  
+Info    : 15 swaps performed 
+Info    : 2872 illegal tets 
+Info    : SplitImprove 
+Info    : badmax = 2910.17 
+Info    : 557 splits performed 
+Info    : SwapImprove  
+Info    : 253 swaps performed 
+Info    : SwapImprove2  
+Info    : 189 swaps performed 
+Info    : 1368 illegal tets 
+Info    : SplitImprove 
+Info    : badmax = 8719.28 
+Info    : 346 splits performed 
+Info    : SwapImprove  
+Info    : 212 swaps performed 
+Info    : SwapImprove2  
+Info    : 87 swaps performed 
+Info    : 407 illegal tets 
+Info    : SplitImprove 
+Info    : badmax = 9111.24 
+Info    : 130 splits performed 
+Info    : SwapImprove  
+Info    : 63 swaps performed 
+Info    : SwapImprove2  
+Info    : 10 swaps performed 
+Info    : 85 illegal tets 
+Info    : SplitImprove 
+Info    : badmax = 6582.57 
+Info    : 35 splits performed 
+Info    : SwapImprove  
+Info    : 5 swaps performed 
+Info    : SwapImprove2  
+Info    : 0 swaps performed 
+Info    : 4 illegal tets 
+Info    : SplitImprove 
+Info    : badmax = 1532.29 
+Info    : 2 splits performed 
+Info    : SwapImprove  
+Info    : 1 swaps performed 
+Info    : SwapImprove2  
+Info    : 0 swaps performed 
+Info    : 0 illegal tets 
+Info    : Volume Optimization 
+Info    : CombineImprove 
+Info    : 397 elements combined 
+Info    : ImproveMesh 
+Info    : Total badness = 146079 
+Info    : Total badness = 139931 
+Info    : SplitImprove 
+Info    : badmax = 915.879 
+Info    : 9 splits performed 
+Info    : ImproveMesh 
+Info    : Total badness = 140061 
+Info    : Total badness = 139496 
+Info    : SwapImprove  
+Info    : 2296 swaps performed 
+Info    : SwapImprove2  
+Info    : 0 swaps performed 
+Info    : ImproveMesh 
+Info    : Total badness = 133133 
+Info    : Total badness = 129396 
+Info    : CombineImprove 
+Info    : 43 elements combined 
+Info    : ImproveMesh 
+Info    : Total badness = 128399 
+Info    : Total badness = 128217 
+Info    : SplitImprove 
+Info    : badmax = 496.278 
+Info    : 13 splits performed 
+Info    : ImproveMesh 
+Info    : Total badness = 128482 
+Info    : Total badness = 128380 
+Info    : SwapImprove  
+Info    : 543 swaps performed 
+Info    : SwapImprove2  
+Info    : 0 swaps performed 
+Info    : ImproveMesh 
+Info    : Total badness = 127343 
+Info    : Total badness = 126036 
+Info    : CombineImprove 
+Info    : 12 elements combined 
+Info    : ImproveMesh 
+Info    : Total badness = 125566 
+Info    : Total badness = 125483 
+Info    : SplitImprove 
+Info    : badmax = 357.682 
+Info    : 14 splits performed 
+Info    : ImproveMesh 
+Info    : Total badness = 125727 
+Info    : Total badness = 125634 
+Info    : SwapImprove  
+Info    : 179 swaps performed 
+Info    : SwapImprove2  
+Info    : 0 swaps performed 
+Info    : ImproveMesh 
+Info    : Total badness = 125329 
+Info    : Total badness = 124951 
+Info    : Done optimizing mesh (Wall 3.43493s, CPU 3.39401s)
+Info    : Reconstructing periodicity for curve connection 19 - 4
+Info    : Reconstructing periodicity for curve connection 24 - 6
+Info    : Reconstructing periodicity for curve connection 35 - 28
+Info    : Reconstructing periodicity for curve connection 38 - 26
+Info    : Reconstructing periodicity for curve connection 40 - 16
+Info    : Reconstructing periodicity for curve connection 43 - 13
+Info    : Reconstructing periodicity for curve connection 45 - 1
+Info    : Reconstructing periodicity for curve connection 51 - 34
+Info    : Reconstructing periodicity for curve connection 52 - 30
+Info    : Reconstructing periodicity for curve connection 53 - 2
+Info    : Reconstructing periodicity for curve connection 56 - 11
+Info    : Reconstructing periodicity for curve connection 57 - 33
+Info    : Reconstructing periodicity for curve connection 60 - 47
+Info    : Reconstructing periodicity for curve connection 62 - 29
+Info    : Reconstructing periodicity for curve connection 63 - 3
+Info    : Reconstructing periodicity for curve connection 65 - 64
+Info    : Reconstructing periodicity for curve connection 66 - 44
+Info    : Reconstructing periodicity for curve connection 67 - 49
+Info    : Reconstructing periodicity for surface connection 13 - 5
+Info    : Reconstructing periodicity for surface connection 14 - 7
+Info    : Reconstructing periodicity for surface connection 17 - 16
+Info    : Reconstructing periodicity for surface connection 19 - 11
+Info    : Reconstructing periodicity for surface connection 20 - 1
+Info    : Reconstructing periodicity for surface connection 21 - 9
+Info    : 11638 nodes 58485 elements
+Info    : Meshing order 2 (curvilinear on)...
+Info    : [  0%] Meshing curve 1 order 2
+Info    : [ 10%] Meshing curve 2 order 2
+Info    : [ 10%] Meshing curve 3 order 2
+Info    : [ 10%] Meshing curve 4 order 2
+Info    : [ 10%] Meshing curve 5 order 2
+Info    : [ 10%] Meshing curve 6 order 2
+Info    : [ 10%] Meshing curve 7 order 2
+Info    : [ 10%] Meshing curve 8 order 2
+Info    : [ 10%] Meshing curve 9 order 2
+Info    : [ 20%] Meshing curve 10 order 2
+Info    : [ 20%] Meshing curve 11 order 2
+Info    : [ 20%] Meshing curve 12 order 2
+Info    : [ 20%] Meshing curve 13 order 2
+Info    : [ 20%] Meshing curve 14 order 2
+Info    : [ 20%] Meshing curve 15 order 2
+Info    : [ 20%] Meshing curve 16 order 2
+Info    : [ 20%] Meshing curve 17 order 2
+Info    : [ 20%] Meshing curve 18 order 2
+Info    : [ 30%] Meshing curve 19 order 2
+Info    : [ 30%] Meshing curve 20 order 2
+Info    : [ 30%] Meshing curve 21 order 2
+Info    : [ 30%] Meshing curve 22 order 2
+Info    : [ 30%] Meshing curve 23 order 2
+Info    : [ 30%] Meshing curve 24 order 2
+Info    : [ 30%] Meshing curve 25 order 2
+Info    : [ 30%] Meshing curve 26 order 2
+Info    : [ 30%] Meshing curve 27 order 2
+Info    : [ 40%] Meshing curve 28 order 2
+Info    : [ 40%] Meshing curve 29 order 2
+Info    : [ 40%] Meshing curve 30 order 2
+Info    : [ 40%] Meshing curve 31 order 2
+Info    : [ 40%] Meshing curve 32 order 2
+Info    : [ 40%] Meshing curve 33 order 2
+Info    : [ 40%] Meshing curve 34 order 2
+Info    : [ 40%] Meshing curve 35 order 2
+Info    : [ 40%] Meshing curve 36 order 2
+Info    : [ 50%] Meshing curve 37 order 2
+Info    : [ 50%] Meshing curve 38 order 2
+Info    : [ 50%] Meshing curve 39 order 2
+Info    : [ 50%] Meshing curve 40 order 2
+Info    : [ 50%] Meshing curve 41 order 2
+Info    : [ 50%] Meshing curve 42 order 2
+Info    : [ 50%] Meshing curve 43 order 2
+Info    : [ 50%] Meshing curve 44 order 2
+Info    : [ 50%] Meshing curve 45 order 2
+Info    : [ 60%] Meshing curve 46 order 2
+Info    : [ 60%] Meshing curve 47 order 2
+Info    : [ 60%] Meshing curve 48 order 2
+Info    : [ 60%] Meshing curve 49 order 2
+Info    : [ 60%] Meshing curve 50 order 2
+Info    : [ 60%] Meshing curve 51 order 2
+Info    : [ 60%] Meshing curve 52 order 2
+Info    : [ 60%] Meshing curve 53 order 2
+Info    : [ 60%] Meshing curve 54 order 2
+Info    : [ 70%] Meshing curve 55 order 2
+Info    : [ 70%] Meshing curve 56 order 2
+Info    : [ 70%] Meshing curve 57 order 2
+Info    : [ 70%] Meshing curve 58 order 2
+Info    : [ 70%] Meshing curve 59 order 2
+Info    : [ 70%] Meshing curve 60 order 2
+Info    : [ 70%] Meshing curve 61 order 2
+Info    : [ 70%] Meshing curve 62 order 2
+Info    : [ 70%] Meshing curve 63 order 2
+Info    : [ 80%] Meshing curve 64 order 2
+Info    : [ 80%] Meshing curve 65 order 2
+Info    : [ 80%] Meshing curve 66 order 2
+Info    : [ 80%] Meshing curve 67 order 2
+Info    : [ 80%] Meshing surface 1 order 2
+Info    : [ 80%] Meshing surface 2 order 2
+Info    : [ 80%] Meshing surface 3 order 2
+Info    : [ 80%] Meshing surface 4 order 2
+Info    : [ 80%] Meshing surface 5 order 2
+Info    : [ 90%] Meshing surface 6 order 2
+Info    : [ 90%] Meshing surface 7 order 2
+Info    : [ 90%] Meshing surface 8 order 2
+Info    : [ 90%] Meshing surface 9 order 2
+Info    : [ 90%] Meshing surface 10 order 2
+Info    : [ 90%] Meshing surface 11 order 2
+Info    : [ 90%] Meshing surface 12 order 2
+Info    : [ 90%] Meshing surface 13 order 2
+Info    : [ 90%] Meshing surface 14 order 2
+Info    : [100%] Meshing surface 15 order 2
+Info    : [100%] Meshing surface 16 order 2
+Info    : [100%] Meshing surface 17 order 2
+Info    : [100%] Meshing surface 18 order 2
+Info    : [100%] Meshing surface 19 order 2
+Info    : [100%] Meshing surface 20 order 2
+Info    : [100%] Meshing surface 21 order 2
+Info    : [100%] Meshing volume 1 order 2
+Info    : Surface mesh: worst distortion = 0.928009 (0 elements in ]0, 0.2]); worst gamma = 0.129568
+Info    : Volume mesh: worst distortion = 0.776738 (0 elements in ]0, 0.2])
+Info    : Done meshing order 2 (Wall 0.34638s, CPU 0.346474s)
+Info    : Reconstructing periodicity for curve connection 19 - 4
+Info    : Reconstructing periodicity for curve connection 24 - 6
+Info    : Reconstructing periodicity for curve connection 35 - 28
+Info    : Reconstructing periodicity for curve connection 38 - 26
+Info    : Reconstructing periodicity for curve connection 40 - 16
+Info    : Reconstructing periodicity for curve connection 43 - 13
+Info    : Reconstructing periodicity for curve connection 45 - 1
+Info    : Reconstructing periodicity for curve connection 51 - 34
+Info    : Reconstructing periodicity for curve connection 52 - 30
+Info    : Reconstructing periodicity for curve connection 53 - 2
+Info    : Reconstructing periodicity for curve connection 56 - 11
+Info    : Reconstructing periodicity for curve connection 57 - 33
+Info    : Reconstructing periodicity for curve connection 60 - 47
+Info    : Reconstructing periodicity for curve connection 62 - 29
+Info    : Reconstructing periodicity for curve connection 63 - 3
+Info    : Reconstructing periodicity for curve connection 65 - 64
+Info    : Reconstructing periodicity for curve connection 66 - 44
+Info    : Reconstructing periodicity for curve connection 67 - 49
+Info    : Reconstructing periodicity for surface connection 13 - 5
+Info    : Reconstructing periodicity for surface connection 14 - 7
+Info    : Reconstructing periodicity for surface connection 17 - 16
+Info    : Reconstructing periodicity for surface connection 19 - 11
+Info    : Reconstructing periodicity for surface connection 20 - 1
+Info    : Reconstructing periodicity for surface connection 21 - 9
+Info    : Writing 'meshes/prim_eps0.0025.msh'...
+Info    : Done writing 'meshes/prim_eps0.0025.msh'
+tets: 38682

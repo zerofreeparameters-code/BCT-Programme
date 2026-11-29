@@ -1,0 +1,6 @@
+rc=0.08: unique K = 117, max lam0 = 9.5076, min lam1 = 14.7612, ratio = 1.5526
+rc=0.06: unique K = 144, max lam0 = 9.6461, min lam1 = 14.8451, ratio = 1.5390
+rc=0.045: unique K = 117, max lam0 = 9.7090, min lam1 = 14.8882, ratio = 1.5335
+lam_ac(X)=9.7599 within10%=True ; min1=14.9275 > 1.2*max0=11.7123: True ; SC-VB-3 kill=False
+triplet 46.6847 within3%=True ; flat-pair bw=0.0540 ; third-branch first step GX=48.561
+VERDICT: SC-VB-1
