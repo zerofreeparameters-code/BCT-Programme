@@ -1,6 +1,6 @@
 # BCT Programme - Zenodo DOI Registry
 
-Auto-updated: 2026-12-02 00:53 UTC
+Auto-updated: 2026-12-03 06:01 UTC
 
 Total records: 135
 
