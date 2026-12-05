@@ -7,9 +7,10 @@
 \title{Critical coupling of compact U(1) lattice gauge theory\\ on the four-dimensional $D_4$ lattice}
 
 \author{M.~R.~Cabri\'e}
+\thanks{ORCID 0009-0007-9561-9859; ZeroFreeParameters@gmail.com}
 \affiliation{Independent researcher, Victoria, Australia}
 
-\date{DRAFT v0.1, 23 November 2026 --- not yet submitted}
+\date{DRAFT v0.2, 29 November 2026 --- not yet submitted}
 
 \begin{abstract}
 We measure the confinement--Coulomb transition of pure compact U(1) gauge theory with the
@@ -53,8 +54,8 @@ lattice phenomenon, and on the hypercubic lattice it is first order.
 
 Sites are the points of $\mathbb{Z}^4$ with even coordinate sum, in a periodic box of side $L$
 ($L^4/2$ sites). Each site has 24 nearest neighbours at $(\pm1,\pm1,0,0)$ and permutations, so
-there are 12 links per site. Three mutually nearest sites form an equilateral triangle; there
-are 32 triangles per site and 8 through every link. The link variables are phases
+there are 12 links per site. Three mutually nearest sites form an equilateral triangle; 96 triangles pass through
+every site (32 per site when each is counted once) and 8 through every link. The link variables are phases
 $\theta_\ell\in(-\pi,\pi]$, and
 \begin{equation}
 S=\beta\sum_{\triangle}\bigl(1-\cos\theta_\triangle\bigr),
@@ -88,7 +89,8 @@ fluctuation $C=N_\triangle\,{\rm var}(E)$.
 \emph{Checks (code~B).} Gauge invariance holds to $4\times10^{-15}$. At $\beta=0.1$,
 $\langle\cos\theta_\triangle\rangle=0.05027(10)$, against $u+3u^3=0.05031$ from the
 strong-coupling series with $u=I_1(\beta)/I_0(\beta)$; the cubic term arises because each
-triangle is a face of three tetrahedra. At $\beta=20$, $E=0.008612(4)$ against the
+triangle is a face of exactly three tetrahedra, the smallest closed surfaces of the lattice.
+At $\beta=20$, $E=0.008612(4)$ against the
 leading weak-coupling value $11/(64\beta)=0.008594$.
 
 \emph{Calibration.} On the hypercubic lattice at $L=8$ code~B finds the maximum of $C$ at
@@ -189,7 +191,8 @@ second code was written in a separate session that had no access to the first re
 author takes responsibility for the content. Pre-registrations, both codes, unit tests, every
 energy time series and the result files are in the public repository
 \url{https://github.com/zerofreeparameters-code/BCT-Programme} under
-\texttt{audit/gates/CRIT} and \texttt{audit/gates/CRIT2}.
+\texttt{audit/gates/CRIT} (code~A) and \texttt{audit/gates/CRIT2} (code~B), at commit
+\texttt{61a4d8c}.
 
 \begin{thebibliography}{99}
 \bibitem{Wilson1974} K.~G.~Wilson, Phys.\ Rev.\ D \textbf{10}, 2445 (1974).
@@ -199,7 +202,7 @@ energy time series and the result files are in the public repository
 \bibitem{JNZ1983} J.~Jers\'ak, T.~Neuhaus, and P.~M.~Zerwas, Phys.\ Lett.\ B \textbf{133}, 103 (1983).
 \bibitem{Arnold2003} G.~Arnold, B.~Bunk, T.~Lippert, and K.~Schilling, Nucl.\ Phys.\ B Proc.\ Suppl.\ \textbf{119}, 864 (2003), arXiv:hep-lat/0210010.
 \bibitem{Celmaster1982} W.~Celmaster, Phys.\ Rev.\ D \textbf{26}, 2955 (1982).
-\bibitem{KatzNogradi2026} S.~D.~Katz and D.~Nogradi, Phys.\ Rev.\ D \textbf{114}, 054504 (2026), arXiv:2512.10604.
+\bibitem{KatzNogradi2026} S.~D.~Katz and D.~Nogradi, Phys.\ Rev.\ D \textbf{114}, 054504 (2026), arXiv:2512.10604, doi:10.1103/46gx-2xmv.
 \bibitem{BestFisher1979} D.~J.~Best and N.~I.~Fisher, J.\ R.\ Stat.\ Soc.\ C \textbf{28}, 152 (1979).
 \bibitem{Creutz1979} M.~Creutz, L.~Jacobs, and C.~Rebbi, Phys.\ Rev.\ D \textbf{20}, 1915 (1979).
 \end{thebibliography}
