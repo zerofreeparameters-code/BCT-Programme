@@ -360,3 +360,9 @@ tiering and scripts in the deliverable.
 - **PRED2** appeared both as queued item 2 and as a closed block — it had closed (SC-PRED-1).
 - **Gate XI** appeared as queued "(new, proposed)" although MINIMAL_BCT §0 cited "Gate XI, SC-XI-3"
   as run — a stale queue entry.
+
+## Gate SCRATCH — closed 22 Dec 2026
+
+**ASSERTED (STOP at Step 0.1).** No functional from the Gelfand–Yaglom/APS determinant to x_EW is written in any source reached; no determinant computed. 1 missing map + 9 free choices. The target 0.339345 is S_D4sc/S_EW − 1 (App AF/AM.3), not the back-solve of S_EW = (π⁵/12)/(1−x), which is 0.3366; 0.339345 gives v = 210 GeV. The "5r_oct²/32π²" APS term is a fit and is not an eta invariant (η(0) is scale-invariant). SC-SCR-3 and SC-SCR-4 patterns both present. CN-SCRATCH-01…08 (prefix CN-SCR is taken by Gate SCR). Card was never pre-registered; past chats were on. `gates/SCRATCH/`.
+
+Follow-ons, not gates: (1) correct 0.339345 across App AF–BA, One Medium C.3 and §12; (2) check the Zenodo texts of Letters 240, 244, 258 for a stated map.

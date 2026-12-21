@@ -1,0 +1,49 @@
+== A. WHERE DOES 0.339345 COME FROM? ==
+S_D4sc = (pi^5/6)/(1-4a0/pi)                               51.48893626117179636609129582500818084154
+S_EW(obs), as printed in App AM                            38.443365
+definition 1 (App AF/AM.3): S_D4sc/S_EW - 1                0.339345196789401665699433330693298592398
+definition 2 (AM.1/AS/AY):  1 - (pi^5/12)/S_EW             0.3366439072445022843717823391122767945342
+App AM 'required' S_bare = S_EW(1-0.339345)                25.397801304075
+target vs definition 2, percent                            0.8023590201310043300841046784213084406341
+def-2 back-solve, mP=1.2209e19, v=246                      0.3366440543062560749208892256279981492242
+def-2 back-solve, mP=1.2209e19, v=246.21965                0.3366286537111828845517231546324322994763
+def-2 back-solve, mP=1.220890e19, v=246                    0.3366439129721709001090604937011655054136
+def-2 back-solve, mP=1.220890e19, v=246.21965              0.3366285123705351560208981413154081902549
+
+== B. v (GeV) IMPLIED BY EACH PRINTED x_EW, scale = mP exp(-(pi^5/12)/(1-x)) ==
+TARGET 0.339345                          x=0.339345             v=210.2203  vs target        0.0%  vs def-2    0.80236%
+1/3 (App AX)                             x=0.3333333333333333   v=297.7447  vs target    -1.7716%  vs def-2   -0.98341%
+(pi+8a0)/(3pi) (App AZ, L244-B)          x=0.3396214863346105   v=206.8502  vs target   0.081476%  vs def-2    0.88449%
+GP LO 4pi^3 r_oct/(3S)                   x=0.3357488673628104   v=259.0788  vs target    -1.0597%  vs def-2   -0.26587%
+GP NLO x(1+NLO) (L127 v1)                x=0.3391677384759254   v=212.4082  vs target  -0.052236%  vs def-2     0.7497%
+GP NNLO x(1+a0 r_oct/pi) (L244-A)        x=0.3393333777134193   v=210.3631  vs target -0.0034249%  vs def-2    0.79891%
+N3LO + '5r^2/32pi^2' (L244-A)            x=0.3393450003734254   v=210.2203  vs target  1.1004e-7%  vs def-2    0.80236%
+1/3 + pi a0/7 (L127 v2, L128)            x=0.3366580609691974   v=245.7984  vs target    -0.7918%  vs def-2  0.0042044%
+
+== C. THE FITTED 'APS' TERM ==
+dS = 5 r_oct^2/(32 pi^2)                                   0.0006790612031888743319801296821410191847857
+N3LO                                                       0.3393450003734253918814162881709994659384
+N3LO minus rounded target 0.339345                         0.0000000003734253918814162881709994659383914543434
+N3LO minus App AX unrounded target 0.33934519              -0.0000001896265746081185837118290005340616085457
+N3LO relative to unrounded target                          -0.0000005588014216677672187185826931392827714625
+correction the determinant must supply on baseline L244-A  0.00001162228658068227201124286448832742927005
+correction the determinant must supply on baseline L244-B  -0.0002764863346105419128638787221279661211166
+ratio                                                      -23.78932344260875412973881620600339479954
+same, in dS units: baseline A                              0.0006790632771980296307689995263783994565739
+same, in dS units: baseline B                              -0.01615445593926181294581183996225120930778
+
+== D. MODE SUM IN THE JUNE HANDOVER ==
+-2 zeta'(-1)+zeta'(0)                                      -0.5880962458037708833524904159200563543333
+handover 'required Oh correction' = |delta| S_bare         0.007050855080412990824467885481312628974862
+raw partial sum, N=10 (diverges)                           -50.72827874904271791485589378113981009485
+raw partial sum, N=100 (diverges)                          -5001.460627892262455014000259118178865281
+raw partial sum, N=1000 (diverges)                         -500002.2244310862170948854993621280493826
+Oh branching: H_l of dimension (l+1)^2 splits into irreps whose dimensions still add to (l+1)^2.
+On a round ball with a centred instanton h_l is the same for all of them -> Oh correction to the sum = 0 exactly.
+
+== E. BOUNDARY DIRAC OPERATOR ON S^3 (sec.2.4) ==
+l=0 block eigenvalues(f): {(2*f + 3)/2: 2, f + 3/2: 1, 3/2 - 3*f: 1}
+f = 0 (l<=2) |lambda|<=3: {'-5/2': 12, '-3/2': 4, '3/2': 4, '5/2': 12}
+f = 1/2 (l<=2) |lambda|<=3: {'-3': 8, '-2*sqrt(2)': 9, '-2': 3, '-sqrt(3)': 4, '0': 1, 'sqrt(3)': 4, '2': 3, '2*sqrt(2)': 9, '3': 8}
+f = 1 (l<=2) |lambda|<=3: {'-5/2': 12, '-3/2': 4, '3/2': 4, '5/2': 12}
+zero of singlet level 3/2-3f: f=1/2 <=> rho = R. So the 'natural' choice rho=r_oct sits exactly ON a boundary zero mode.
