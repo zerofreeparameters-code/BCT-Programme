@@ -1,0 +1,12 @@
+void, 1 conventional cube: links 32 loops 24 ice states 44730 zero-flux 3948
+   connected pieces of the zero-flux sector: 1 sizes [3948]
+   mu =  1.00  E0 = 0.000000   next 0.746263 0.746263
+   mu =  0.50  E0 = -4.482714   next -3.840727 -3.840727
+   mu =  0.00  E0 = -9.451161   next -8.741025 -8.741025
+Step 1 check: diagonal second-order energy over all 44730 ice states: min -37.760000000000 max -37.760000000000; formula -37.760000000000; energy denominators {2.0}
+diamond, 2x2x2 primitive: links 32 loops 32 ice states 2970 zero-flux 396
+   connected pieces of the zero-flux sector: 13 sizes [384   1   1   1   1   1]
+   mu =  1.00  E0 = 0.000000   next 2.000000 2.000000
+   mu =  0.50  E0 = -4.000000   next -2.000000 -2.000000
+   mu =  0.00  E0 = -8.000000   next -6.000000 -6.000000
+EXACT CHECKS PASS

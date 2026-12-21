@@ -166,7 +166,7 @@ Verdicts here are quoted from the Project docs or the Cold Ledger, not from this
    two incompatible values (m = m_P in Letter 20 vs 0.305 m_P from AZ6 + App E.3); card it.
    (c) **Gate QICE** — quantum Monte Carlo of ring exchange on the void network's ice manifold
    (`desk/ICE_PHOTON_2026-11-29/` §8): does the emergent photon survive away from the RK point?
-   Heavy; a scheduled cloud task. (d) Ledger: amend CN-ICE-05 (Polyakov is a 2+1D theorem; DL-BETA
+   **Run 22 Dec: SC-QICE-0, control not passed; needs a v2 card** (see the end of this file). (d) Ledger: amend CN-ICE-05 (Polyakov is a 2+1D theorem; DL-BETA
    measured the 3+1D Coulomb phase on this network) and CN-ICE-07 ("geometry-fixed" → "geometry-
    permitted": the photon's existence is geometric, its speed and α are not).
 7. **From SONO (12 Nov):** CN-SONO-13 — `BCT_Volumes_Zenodo_Guide.md` L40 should stop describing
@@ -367,6 +367,10 @@ tiering and scripts in the deliverable.
 
 Follow-ons, not gates: (1) correct 0.339345 across App AF–BA, One Medium C.3 and §12; (2) check the Zenodo texts of Letters 240, 244, 258 for a stated map.
 
-## Gate QICE — pre-registered 22 Dec 2026, NOT RUN
+## Gate QICE — run 22 Dec 2026, SC-QICE-0 (control did not pass; void network not tested)
 
-Card `gates/gate_QICE_prompt.md`, digest `gates/PREREG_20261222_QICE.sha256`. Kill test of the ice-rule model from `desk/ICE_PHOTON_2026-11-29/`: is the void network still a U(1) liquid at V = 0? A new model, not BCT as written. Run in a fresh thread, then a blind replication by a different model.
+Card `gates/gate_QICE_prompt.md`, digest `gates/PREREG_20261222_QICE.sha256`, result `gates/QICE/gate_QICE_RESULT.md`. Run by Claude Opus 5.6 in a fresh thread. Kill test of the ice-rule model from `desk/ICE_PHOTON_2026-11-29/`; a new model, not BCT as written.
+
+Step 1: V = 0 is the simplest version (second order, one hopping number per void type). Step 2: every exact number reproduced, Monte Carlo agrees. Step 3: spin ice at μ = −1 came out NOT LIQUID, as it must; at μ = 0 it scored UNDETERMINED under the rules frozen beforehand, where LIQUID was required. The gate stopped there. Post hoc, the miss is the 128-link cluster alone. No statement about the void network and no tier move; its μ < 1 behaviour above 32 links is still unseen. CN-QICE-01…06.
+
+**Next:** a v2 card with its own PREREG line, in a fresh thread, if the question is still wanted (suggested changes in §7 of the result: m ≥ 3 in the flux fits, m = 6 added, a stated error model, one-sided order test). The blind replication by a different model waits for a v2 verdict.

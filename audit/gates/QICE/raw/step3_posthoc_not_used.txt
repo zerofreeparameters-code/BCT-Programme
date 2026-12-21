@@ -1,0 +1,18 @@
+sizes (2, 3, 4, 5) floor 0.00: kappa 0.2220(0.0002) chi2/dof 19545.2/15 p 0
+sizes (2, 3, 4, 5) floor 0.03: kappa 0.2278(0.0021) chi2/dof 109.1/15 p 2.45e-16
+    W=200: power p = 1.596(0.036)
+    W=220: power p = 1.329(0.018)
+    W=222: power p = 1.330(0.011)
+    W=400: power p = 0.997(0.010)
+sizes (3, 4, 5) floor 0.00: kappa 0.2153(0.0008) chi2/dof 43.2/11 p 9.9e-06
+sizes (3, 4, 5) floor 0.03: kappa 0.2146(0.0026) chi2/dof 4.7/11 p 0.946
+    W=200: power p = 0.896(0.142)
+    W=220: power p = 1.004(0.070)
+    W=222: power p = 0.971(0.044)
+    W=400: power p = 0.954(0.034)
+sizes (4, 5) floor 0.00: kappa 0.2161(0.0019) chi2/dof 8.2/7 p 0.315
+sizes (4, 5) floor 0.03: kappa 0.2170(0.0039) chi2/dof 1.7/7 p 0.973
+order-parameter items at mu = 0, straight line in 1/volume through m = 3, 4, 5
+   A: +0.000089(0.000047)  value at m=5 0.001241
+   B: +0.000006(0.000027)  value at m=5 0.000268
+   C: +0.000001(0.000001)  value at m=5 0.000034

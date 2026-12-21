@@ -1,0 +1,12 @@
+../runs/s2fw_mu0 n 20000/20000 P 0 0 0 Eref -9.45641 Egrowth -9.44988 flips 3.77e+06 rate 1.6e+06/s wall 2
+mu 0 forward steps    0: <N_f> 10.5435(0.0025) exact 10.3645;  link matrix: rms z 9.66 max 30.3;  loop matrix rms z 21.23 max 91.3
+mu 0 forward steps   20: <N_f> 10.3443(0.0041) exact 10.3645;  link matrix: rms z 1.06 max 2.7;  loop matrix rms z 2.49 max 11.8
+mu 0 forward steps   40: <N_f> 10.3558(0.0056) exact 10.3645;  link matrix: rms z 0.95 max 2.9;  loop matrix rms z 0.84 max 2.6
+mu 0 forward steps   80: <N_f> 10.3490(0.0075) exact 10.3645;  link matrix: rms z 1.00 max 3.3;  loop matrix rms z 1.08 max 3.0
+mu 0 forward steps  120: <N_f> 10.3552(0.0085) exact 10.3645;  link matrix: rms z 1.11 max 2.7;  loop matrix rms z 1.01 max 2.2
+../runs/s2fw_mu0.5 n 20000/20000 P 0 0 0 Eref -4.47592 Egrowth -4.47903 flips 3.69e+06 rate 1.52e+06/s wall 2
+mu 0.5 forward steps    0: <N_f> 9.4932(0.0036) exact 9.4987;  link matrix: rms z 1.45 max 4.0;  loop matrix rms z 18.48 max 68.6
+mu 0.5 forward steps   20: <N_f> 9.4480(0.0041) exact 9.4987;  link matrix: rms z 2.60 max 8.1;  loop matrix rms z 5.00 max 18.0
+mu 0.5 forward steps   40: <N_f> 9.4832(0.0046) exact 9.4987;  link matrix: rms z 1.17 max 4.2;  loop matrix rms z 1.65 max 5.6
+mu 0.5 forward steps   80: <N_f> 9.4992(0.0056) exact 9.4987;  link matrix: rms z 1.08 max 2.6;  loop matrix rms z 0.94 max 2.2
+mu 0.5 forward steps  120: <N_f> 9.5082(0.0073) exact 9.4987;  link matrix: rms z 1.11 max 3.1;  loop matrix rms z 1.24 max 2.7
