@@ -366,3 +366,7 @@ tiering and scripts in the deliverable.
 **ASSERTED (STOP at Step 0.1).** No functional from the Gelfand–Yaglom/APS determinant to x_EW is written in any source reached; no determinant computed. 1 missing map + 9 free choices. The target 0.339345 is S_D4sc/S_EW − 1 (App AF/AM.3), not the back-solve of S_EW = (π⁵/12)/(1−x), which is 0.3366; 0.339345 gives v = 210 GeV. The "5r_oct²/32π²" APS term is a fit and is not an eta invariant (η(0) is scale-invariant). SC-SCR-3 and SC-SCR-4 patterns both present. CN-SCRATCH-01…08 (prefix CN-SCR is taken by Gate SCR). Card was never pre-registered; past chats were on. `gates/SCRATCH/`.
 
 Follow-ons, not gates: (1) correct 0.339345 across App AF–BA, One Medium C.3 and §12; (2) check the Zenodo texts of Letters 240, 244, 258 for a stated map.
+
+## Gate QICE — pre-registered 22 Dec 2026, NOT RUN
+
+Card `gates/gate_QICE_prompt.md`, digest `gates/PREREG_20261222_QICE.sha256`. Kill test of the ice-rule model from `desk/ICE_PHOTON_2026-11-29/`: is the void network still a U(1) liquid at V = 0? A new model, not BCT as written. Run in a fresh thread, then a blind replication by a different model.
