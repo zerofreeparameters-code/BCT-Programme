@@ -1,0 +1,5 @@
+X0 4-pt fit predicts rc=0.035: 9.7346  computed: 9.7345  diff 1.2e-04
+L0 4-pt fit predicts rc=0.035: 5.7977  computed: 5.7976  diff 4.8e-05
+X1 4-pt fit predicts rc=0.035: 14.9071  computed: 14.9072  diff -1.3e-04
+G1 4-pt fit predicts rc=0.035: 24.8232  computed: 24.8210  diff 2.2e-03
+Tri 4-pt fit predicts rc=0.035: 46.5904  computed: 46.5872  diff 3.2e-03

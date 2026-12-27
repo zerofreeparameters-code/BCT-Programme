@@ -1,0 +1,6 @@
+                                                                                
+void volume in cell: 0.18348123923675042  touching value: 0.18350800558824878  expected removed ~6 pi rc^4 = 2.828611485475911e-05
+periodic pairs: 6
+rim curves: 12
+tets: 116654
+minSICN min/1%: 0.286 0.583

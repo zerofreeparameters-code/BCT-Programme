@@ -1,0 +1,13 @@
+lam [0.] deg 1 spread 0.00e+00  best A1g   A1g:1.98e+00 Eg:4.80e-14 T1u:8.37e-14 T2g:2.79e-14 A2u:4.15e-13 T2u:2.20e-12 T1g:4.48e-12 Eu:8.62e-12 A2g:2.41e-10
+lam [24.72868] deg 1 spread 0.00e+00  best A2u   A1g:1.49e-13 Eg:3.98e-12 T1u:2.61e-12 T2g:7.25e-12 A2u:9.73e-01 T2u:1.60e-11 T1g:1.65e-11 Eu:6.33e-11 A2g:1.84e-12
+lam [42.99006] deg 1 spread 0.00e+00  best A1g   A1g:2.73e-03 Eg:6.00e-12 T1u:1.77e-10 T2g:1.79e-11 A2u:1.80e-12 T2u:1.11e-12 T1g:2.74e-11 Eu:5.20e-11 A2g:4.54e-11
+lam [46.49704 46.49716 46.49722] deg 3 spread 1.85e-04  best T1u   A1g:2.25e-12 Eg:1.22e-11 T1u:2.29e-01 T2g:6.08e-11 A2u:7.86e-12 T2u:2.16e-11 T1g:9.54e-11 Eu:2.04e-10 A2g:2.20e-10
+lam [64.92463 64.92477 64.92509] deg 3 spread 4.59e-04  best T2g   A1g:1.79e-12 Eg:4.14e-12 T1u:1.19e-10 T2g:1.56e+00 A2u:1.25e-11 T2u:1.08e-10 T1g:2.68e-11 Eu:1.40e-10 A2g:1.09e-09
+lam [130.46972 130.47075 130.47121] deg 3 spread 1.49e-03  best T1u   A1g:1.20e-10 Eg:9.29e-10 T1u:5.30e-01 T2g:2.56e-10 A2u:2.47e-11 T2u:6.04e-10 T1g:5.53e-10 Eu:2.75e-10 A2g:3.88e-10
+volume fraction of octahedral-hole region: 0.5207  (tetrahedral: 0.4793)
+lam    0.0000 deg 1  |u|^2 fraction in oct-hole region 0.521  (enhancement over volume share 1.00)
+lam   24.7287 deg 1  |u|^2 fraction in oct-hole region 0.036  (enhancement over volume share 0.07)
+lam   42.9901 deg 1  |u|^2 fraction in oct-hole region 0.427  (enhancement over volume share 0.82)
+lam   46.4970 deg 3  |u|^2 fraction in oct-hole region 0.587  (enhancement over volume share 1.13)
+lam   64.9246 deg 3  |u|^2 fraction in oct-hole region 0.341  (enhancement over volume share 0.66)
+lam  130.4697 deg 3  |u|^2 fraction in oct-hole region 0.334  (enhancement over volume share 0.64)
